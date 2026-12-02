@@ -7,3 +7,23 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951563/hls/playlist.m3u8?ads.xumo_c
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00658-canelamediainc-caneladeportes-rewardedtv/playlist.m3u8
 #EXTINF:-1 tvg-id="AyMSports.mx@SD" tvg-name="AyM Sports" tvg-country="MX" tvg-language="spa" group-title="Deportes",AyM Sports
 https://aym-as.otteravision.com/aym/as/as_720p_high.m3u8
+
+# Argentina
+#EXTINF:-1 tvg-id="TyCSportsFan.ar@FAST" tvg-name="TyC Sports Fan" tvg-country="AR" tvg-language="spa" group-title="Deportes",TyC Sports Fan
+https://streams2.sofast.tv/ptnr-hispasat/title-TYC-SPORTS-LATMA/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/18a85327-6b17-4d41-8c2f-41ff8511c1dd/sofastplayout/2f7c083c-a970-4cd4-a634-0b56fed45495/manifest.m3u8
+# Chile
+#EXTINF:-1 tvg-id="TVTurf.cl@SD" tvg-name="TV Turf" tvg-country="CL" tvg-language="spa" group-title="Deportes" tvg-logo="https://cdn.m3u.cl/logo/374_TV_Turf.png",TV Turf
+https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=lufv0n9d&t=1711909093&q=2&s=sd&PlaylistM3UCL
+#EXTINF:-1 tvg-id="ValparaisoSporting.cl@HD" tvg-name="Valparaíso Sporting" tvg-country="CL" tvg-language="spa" group-title="Deportes" tvg-logo="https://cdn.m3u.cl/logo/375_Valparaiso_Sporting.png",Valparaíso Sporting
+https://unlimited1-cl-isp.dps.live/sportinghd/sportinghd.smil/playlist.m3u8?PlaylistM3UCL
+# España y versiones para España
+#EXTINF:-1 tvg-id="FutsalmaferTV.es@SD" tvg-name="Futsalmafer.tv" tvg-country="ES" tvg-language="spa" group-title="Deportes",Futsalmafer.tv
+https://play.agenciastreaming.com:8081/futsalmafertv/index.m3u8
+#EXTINF:-1 tvg-id="HorseTV.es@Castellano" tvg-name="Horse TV" tvg-country="ES" tvg-language="spa" group-title="Deportes" tvg-logo="https://i.imgur.com/nK4UUX4.png",Horse TV
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="NauticalChannel.es@Castellano" tvg-name="Nautical Channel" tvg-country="ES" tvg-language="spa" group-title="Deportes" tvg-logo="https://i.imgur.com/2ByDyzL.png",Nautical Channel
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="RealMadridTV.es@SD" tvg-name="Real Madrid TV" tvg-country="ES" tvg-language="spa" group-title="Deportes" tvg-logo="https://i.imgur.com/5pMo7dL.png",Real Madrid TV
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 tvg-id="VinxTV.es@SD" tvg-name="Vinx TV" tvg-country="ES" tvg-language="spa" group-title="Deportes" tvg-logo="https://i.imgur.com/6EGV2eo.png",Vinx TV
+https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
